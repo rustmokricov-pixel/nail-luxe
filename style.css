@@ -553,3 +553,29 @@ footer p {
     padding: 15px;
   }
 }
+.contact-box {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 12px auto;
+  padding: 16px 20px;
+
+  border: 1px solid #c9a36a;
+  border-radius: 40px;
+
+  background: transparent;
+  color: #f2d5a0;
+
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: normal;
+
+  box-shadow: none;
+  transition: 0.3s;
+}
+
+.contact-box:hover {
+  background: rgba(201, 163, 106, 0.15);
+  color: #fff0cc;
+}
